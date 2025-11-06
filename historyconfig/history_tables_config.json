@@ -1,0 +1,27 @@
+[
+  {
+    "table_id": "mazinc-545.mazinc_srbp_history.fundscash",
+    "schema_path": "historyconfig/fundshist_schema.json",
+    "sql_path": "queries/fundscash.sql"
+  },
+  {
+    "table_id": "mazinc-545.mazinc_srbp_history.srbp_ghss",
+    "schema_path": "historyconfig/ghss_history_schema.json",
+    "sql_path": "queries/ghss.sql"
+  },
+  {
+    "table_id": "mazinc-545.mazinc_srbp_history.srbp_investmentdata",
+    "schema_path": "historyconfig/investmentdata_history_schema.json",
+    "sql_path": "queries/investmentdata.sql"
+  },
+  {
+    "table_id": "mazinc-545.mazinc_srbp_history.srbp_investmentplan",
+    "schema_path": "historyconfig/investmentplan_history_schema.json",
+    "sql_path": "queries/investmentplan.sql"
+  },
+  {
+    "table_id": "mazinc-545.mazinc_srbp_history.srbp_uninvestment",
+    "schema_path": "historyconfig/uninvestment_history_schema.json",
+    "sql_path": "queries/uninvestment.sql"
+  }
+]

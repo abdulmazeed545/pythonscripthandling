@@ -1,0 +1,22 @@
+[
+  {
+    "dataset_id": "mazinc_srbp_stage",
+    "location": "US",
+    "description": "Staging dataset for SRBP ingestion"
+  },
+  {
+    "dataset_id": "mazinc_srbp_history",
+    "location": "US",
+    "description": "History dataset for SRBP loading"
+  },
+  {
+    "dataset_id": "mazinc_audit",
+    "location": "US",
+    "description": "Audit dataset for data auditing"
+  },
+  {
+    "dataset_id": "mazinc_srbp_views",
+    "location": "US",
+    "description": "this dataset is for creating views"
+  }
+]

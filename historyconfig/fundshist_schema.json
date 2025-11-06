@@ -1,0 +1,56 @@
+[
+    {
+        "name":"FUND_CASH_ACCT_SEQ",
+        "type":"integer",
+        "mode":"NULLABLE",
+        "description":"cash account sequence"
+    },
+    {
+        "name":"INVST_PLAN_ARR_SEQ",
+        "type":"integer",
+        "mode":"NULLABLE",
+        "description":"investment plan array sequence"
+    },
+    {
+        "name":"ACCT_CASH_FUND",
+        "type":"string",
+        "mode":"NULLABLE",
+        "description":"cash account sequence"
+    },
+    {
+        "name":"ACCT_CASH_FUND_TYPE_CDE",
+        "type":"string",
+        "mode":"NULLABLE",
+        "description":"account cash funds"
+    },
+    {
+        "name":"CCY_ACCT_CASH_FUND_CDE",
+        "type":"string",
+        "mode":"NULLABLE",
+        "description":"empty"
+    },
+    {
+        "name":"LAST_INGESTION_TIMESTAMP",
+        "type":"TIMESTAMP",
+        "mode":"NULLABLE",
+        "description":"ingestion timestamp"
+    },
+    {
+        "name":"PRM_LNE_OF_BUS_CDE_FILTER",
+        "type":"string",
+        "mode":"NULLABLE",
+        "description":"no description"
+    },
+    {
+        "name":"CTRY_CDE_FILTER",
+        "type":"string",
+        "mode":"NULLABLE",
+        "description":"country code"
+    },
+    {
+        "name":"ENTITY_CDE_FILTER",
+        "type":"string",
+        "mode":"NULLABLE",
+        "description":"filters"
+    }
+]

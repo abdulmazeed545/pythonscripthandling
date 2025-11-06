@@ -1,0 +1,62 @@
+[
+    {
+        "name":"ACCT_INVST_NUM",
+        "type":"integer",
+        "mode":"NULLABLE",
+        "description":"cash account sequence"
+    },
+    {
+        "name":"GRP_MEMBER_CDE",
+        "type":"integer",
+        "mode":"NULLABLE",
+        "description":"investment plan array sequence"
+    },
+    {
+        "name":"CTRY_CDE",
+        "type":"integer",
+        "mode":"NULLABLE",
+        "description":"cash account sequence"
+    },
+    {
+        "name":"CE_INCM_CASH_ACCT_TYPE",
+        "type":"integer",
+        "mode":"NULLABLE",
+        "description":"account cash funds"
+    },
+    {
+        "name":"CE_INCM_CASH_ACCT_CCY_CDE",
+        "type":"integer",
+        "mode":"NULLABLE",
+        "description":"empty"
+    },
+    {
+        "name":"CE_INCM_CASH_ACCT",
+        "type":"integer",
+        "mode":"NULLABLE",
+        "description":"ingestion timestamp"
+    },
+    {
+        "name":"LAST_INGESTION_TIMESTAMP",
+        "type":"TIMESTAMP",
+        "mode":"NULLABLE",
+        "description":"no description"
+    },
+    {
+        "name":"PRM_LNE_OF_BUS_CDE_FILTER",
+        "type":"string",
+        "mode":"NULLABLE",
+        "description":"country code"
+    },
+    {
+        "name":"CTRY_CDE_FILTER",
+        "type":"string",
+        "mode":"NULLABLE",
+        "description":"filters"
+    },
+    {
+        "name":"ENTITY_CDE_FILTER",
+        "type":"string",
+        "mode":"NULLABLE",
+        "description":"filters"
+    }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "table_id": "mazinc-545.mazinc_srbp_stage.srbp_fundcash",
+    "schema_path": "config/fundcash_schema.json",
+    "csv_path": "gs://mazinc_stage/FUND_CASH.csv",
+    "write_disposition": "WRITE_TRUNCATE"
+  },
+  {
+    "table_id": "mazinc-545.mazinc_srbp_stage.srbp_ghss",
+    "schema_path": "config/ghss_schema.json",
+    "csv_path": "gs://mazinc_stage/GHSS.csv",
+    "write_disposition": "WRITE_TRUNCATE"
+  },
+  {
+    "table_id": "mazinc-545.mazinc_srbp_stage.srbp_investmentdata",
+    "schema_path": "config/investmentdata_schema.json",
+    "csv_path": "gs://mazinc_stage/INVESTMENT_DATA.csv",
+    "write_disposition": "WRITE_TRUNCATE"
+  },
+  {
+    "table_id": "mazinc-545.mazinc_srbp_stage.srbp_investmentplan",
+    "schema_path": "config/investmentplan_schema.json",
+    "csv_path": "gs://mazinc_stage/INVESTMENT_PLAN.csv",
+    "write_disposition": "WRITE_TRUNCATE"
+  },
+  {
+    "table_id": "mazinc-545.mazinc_srbp_stage.srbp_uninvestment",
+    "schema_path": "config/uninvestment_schema.json",
+    "csv_path": "gs://mazinc_stage/UNINVESTMENT.csv",
+    "write_disposition": "WRITE_TRUNCATE"
+  }
+]
